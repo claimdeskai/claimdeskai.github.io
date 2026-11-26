@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClaimDeskAi: AI tool claims, tested on a normal laptop</title>
+<meta name="description" content="ClaimDeskAi tests AI tool claims on an ordinary laptop and shows the result in short videos on YouTube and Instagram.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231B6B50'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11' fill='none' stroke='%23FBFCFA' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+<symbol id="i-logo" viewBox="0 0 32 32"><rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M9 16.5l4.5 4.5L23 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-yt" viewBox="0 0 24 24"><path fill="#FF0000" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8z"/><path fill="#FBFCFA" d="M9.6 15.6V8.4l6.3 3.6z"/></symbol>
+</svg>
+<header class="site-head">
+<div class="wrap row">
+<a class="brand" href="index.html"><svg class="logo" aria-hidden="true" focusable="false"><use href="#i-logo"/></svg><span>ClaimDeskAi</span></a>
+<nav aria-label="Main">
+<a href="index.html" aria-current="page">Home</a>
+<a href="pages/privacy.html">Privacy</a>
+<a href="pages/terms.html">Terms</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="hero wrap">
+<h1>Does the AI tool do what it claims?</h1>
+<p class="lead">ClaimDeskAi is one person's channel. We test AI tool claims on a normal laptop and show what actually happens.</p>
+<p class="actions">
+<a class="btn" href="https://www.youtube.com/@claimdeskai"><svg class="yt" aria-hidden="true" focusable="false"><use href="#i-yt"/></svg>YouTube channel</a>
+<a class="text-link" href="https://www.instagram.com/claimdeskai/">Instagram @claimdeskai</a>
+</p>
+<figure class="flow">
+<svg viewBox="0 0 640 120" role="img" aria-labelledby="flow-t">
+<title id="flow-t">Each claim is tested on a laptop, then the result is shown</title>
+<line x1="16" y1="48" x2="624" y2="48"/>
+<circle cx="16" cy="48" r="8"/><circle cx="320" cy="48" r="8"/><circle cx="624" cy="48" r="8"/>
+<text x="0" y="96" text-anchor="start">The claim</text>
+<text x="320" y="96" text-anchor="middle">Tested on a normal laptop</text>
+<text x="640" y="96" text-anchor="end">The result, shown in the video</text>
+</svg>
+<figcaption>Each short covers one claim, from the claim to the result.</figcaption>
+</figure>
+</section>
+
+<section class="wrap block">
+<h2>What the channel covers</h2>
+<p>Each short is 30 to 60 seconds long. It takes one AI tool claim, tests it on an ordinary laptop with no special hardware, and reports what happened.</p>
+</section>
+
+<section class="wrap block" aria-labelledby="pub-h">
+<h2 id="pub-h">How publishing works</h2>
+<p>The shorts are published by a private desktop script. Only the channel owner runs it, on the owner's own PC, for the owner's own YouTube channel. It does three things in order:</p>
+<ol class="steps">
+<li>Uploads the owner's own shorts as private videos with a scheduled publish time.</li>
+<li>Checks each upload's status until it shows as scheduled or published.</li>
+<li>Posts the channel's own first comment, then checks that the comment is there.</li>
+</ol>
+<p>No other users sign in to the script, and no data about other people is collected. See the <a href="pages/privacy.html">Privacy Policy</a> for what is stored and how to delete it.</p>
+</section>
+
+<section class="wrap block" aria-labelledby="src-h">
+<h2 id="src-h">Upload script source</h2>
+<p>The two scripts are published unchanged, with no keys or tokens inside:</p>
+<ul class="plain">
+<li><a href="tools/reels_publish.py">tools/reels_publish.py</a>, the YouTube upload, scheduling and comment script</li>
+<li><a href="tools/reels_dm.py">tools/reels_dm.py</a>, the Instagram script</li>
+</ul>
+</section>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<nav class="legal" aria-label="Legal">
+<a href="pages/privacy.html">Privacy Policy</a>
+<a href="pages/terms.html">Terms</a>
+</nav>
+<p>Questions: <a href="mailto:claimdeskai@gmail.com">claimdeskai@gmail.com</a></p>
+<p>&copy; ClaimDeskAi</p>
+</div>
+</footer>
+</body>
+</html>
